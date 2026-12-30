@@ -1,2 +1,50 @@
 # ADS_NLP
-NLP exam
+NLP exam group: ***Andreas Møldrup Holst*** (au717956@uni.au.dk), ***Denitsa Delyanova Pehlivanova*** (au743935@uni.au.dk) & ***Sara Røeder Nielsen*** (au736627@uni.au.dk).
+## About
+This is a Github repository containing all code for the exam for the course ***Natural Language Processing E26*** on the Cognitive Science master at Aarhus University.
+## Project Overview
+The repository is structured as such:
+Folder/File | Description |
+--- | --- |
+`1_descriptive_analysis` | *Contains the complete code for the initial preprocessing of the raw data and the decriptive analysis* |
+`2_change_point_detection` | *Contains the complete code for the change point detection analysis and the embeddings used* |
+`3_topic_modeling` | *Contains the complete code for the topic modeling analysis* |
+`4_linguistic_analysis` | *Contains the complete code for the linguistic analysis, anovas and the two lexicons* |
+`data` | *Contains the raw data and the processed clean data used for the analyses* |
+`figures` | *Contains all computed figures and plots* |
+## Technical Requirements
+The analysis was run via Python 1.146.0. 
+
+Please also note that the analysis were computionally intensive and were run on UCloud using the following machines types:
+
+*For the `1_descriptive_analysis` we used 32 CPU.*
+
+*For the `2_change_point_detection_analysis` and `3_topic_modeling_analysis` we used 1/7 GPU for the embeddings and 128 CPU for the analysis.*
+
+*For the `4_linguistic_analysis` we used 128 CPU.*
+
+## Setup
+Prior to running the code, download the complete dataset from here: 
+https://www.kaggle.com/datasets/aryansingh0909/nyt-articles-21m-2000-present
+
+Prior to running the code, download the two lexicons for the linguistic analysis here:
+
+NRC VAD v1: https://saifmohammad.com/WebPages/nrc-vad.html
+
+NRC Emotion Intensity: https://saifmohammad.com/WebPages/AffectIntensity.htm
+
+Prior to running the code, run the command below to create a virtual environment (`venv`) and install necessary packages within it:
+```python
+bash setup.sh
+```
+## Usage
+To activate the environment you can type specify the script's path in the terminal:
+```python
+# activate env
+source .venv/bin/activate
+
+# quit env
+deactivate
+```
+## Acknowledgements
+Special thanks to *Aryan Singh* (https://www.kaggle.com/aryansingh0909) and the *New York Times* for scrabbing and publishing the complete dataset under the CC0: public domain license.
