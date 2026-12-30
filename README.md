@@ -9,8 +9,8 @@ Folder/File | Description |
 `0_descriptive_analysis` | *Contains the complete code for the initial preprocessing of the raw data and the decriptive analysis* |
 `1_change_point_detection` | *Contains the complete code for the change point detection analysis and the embeddings used* |
 `2_topic_modeling` | *Contains the complete code for the topic modeling analysis and the embeddings used* |
-`3_linguistic_analysis` | *Contains the complete code for the linguistic analysis, anovas and the two lexicons* |
-`data` | *Contains the raw data and the processed clean data used for the analyses* |
+`3_linguistic_analysis` | *Contains the complete code for the linguistic analysis and the anovas* |
+`data` | *Empty folder for placing the raw data and the processed clean data used for the analyses* |
 `figures` | *Contains all computed figures and plots* |
 `requirements.txt` | *Contains all required versions of the packages for the analyses* |
 `setup.sh` | *Contains code for the environment* |
