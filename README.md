@@ -26,10 +26,10 @@ The analysis was run via Python 1.146.0.
   - For the `3_linguistic_analysis` we used 128 CPU.
 
 ## Setup
-Prior to running the code, download the complete dataset and place it in ´data´folder: 
+Prior to running the code, download the complete dataset and place it in `data` folder: 
 https://www.kaggle.com/datasets/aryansingh0909/nyt-articles-21m-2000-present
 
-Prior to running the code, download the two lexicons and place them in ´lexicons´ in the `3_linguistic_analysis` folder for the linguistic analysis:
+Prior to running the code, download the two lexicons and place them in `lexicons` in the `3_linguistic_analysis` folder for the linguistic analysis:
 
   - **NRC VAD v1**: https://saifmohammad.com/WebPages/nrc-vad.html
 
