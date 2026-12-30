@@ -1,5 +1,5 @@
 # ADS_NLP
-NLP exam group: ***Andreas Møldrup Holst*** (au717956@uni.au.dk), ***Denitsa Delyanova Pehlivanova*** (au743935@uni.au.dk) & ***Sara Røeder Nielsen*** (au736627@uni.au.dk).
+NLP exam group: ***Andreas Møldrup Holst*** *(au717956@uni.au.dk)*, ***Denitsa Delyanova Pehlivanova*** *(au743935@uni.au.dk)* & ***Sara Røeder Nielsen*** *(au736627@uni.au.dk)*.
 ## About
 This is a Github repository containing all code for the exam for the course ***Natural Language Processing E26*** on the Cognitive Science master at Aarhus University.
 ## Project Overview
@@ -15,9 +15,9 @@ Folder/File | Description |
 `requirements.txt` | *Contains all required versions of the packages for the analyses* |
 `setup.sh` | *Contains code for the environment* |
 ## Technical Requirements
-The analysis was run via Python 1.146.0. 
+The analysis was run via Python 1.146.0 (Ucloud). 
 
-*Please note that the analysis were computionally intensive and were run on UCloud using the following machines types:*
+*Please note that the analyses were computionally intensive and were run on UCloud using the following machines types:*
 
   - For the `0_descriptive_analysis` we used 32 CPU.
 
