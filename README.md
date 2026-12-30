@@ -1,5 +1,5 @@
 # ADS_NLP
-NLP exam group: ***Andreas Møldrup Holst*** *(au717956@uni.au.dk)*, ***Denitsa Delyanova Pehlivanova*** *(au743935@uni.au.dk)* & ***Sara Røeder Nielsen*** *(au736627@uni.au.dk)*.
+NLP exam group: ***Andreas Møldrup Holst*** (au717956@uni.au.dk), ***Denitsa Delyanova Pehlivanova*** (au743935@uni.au.dk) & ***Sara Røeder Nielsen*** (au736627@uni.au.dk).
 ## About
 This is a Github repository containing all code for the exam for the course ***Natural Language Processing E26*** on the Cognitive Science master at Aarhus University.
 ## Project Overview
