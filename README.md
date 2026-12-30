@@ -6,22 +6,24 @@ This is a Github repository containing all code for the exam for the course ***N
 The repository is structured as such:
 Folder/File | Description |
 --- | --- |
-`1_descriptive_analysis` | *Contains the complete code for the initial preprocessing of the raw data and the decriptive analysis* |
-`2_change_point_detection` | *Contains the complete code for the change point detection analysis and the embeddings used* |
-`3_topic_modeling` | *Contains the complete code for the topic modeling analysis* |
-`4_linguistic_analysis` | *Contains the complete code for the linguistic analysis, anovas and the two lexicons* |
+`0_descriptive_analysis` | *Contains the complete code for the initial preprocessing of the raw data and the decriptive analysis* |
+`1_change_point_detection` | *Contains the complete code for the change point detection analysis and the embeddings used* |
+`2_topic_modeling` | *Contains the complete code for the topic modeling analysis and the embeddings used* |
+`3_linguistic_analysis` | *Contains the complete code for the linguistic analysis, anovas and the two lexicons* |
 `data` | *Contains the raw data and the processed clean data used for the analyses* |
 `figures` | *Contains all computed figures and plots* |
+`requirements.txt` | *Contains all required versions of the packages for the analyses* |
+`setup.sh` | *Contains code for the environment* |
 ## Technical Requirements
 The analysis was run via Python 1.146.0. 
 
-Please also note that the analysis were computionally intensive and were run on UCloud using the following machines types:
+*Please note that the analysis were computionally intensive and were run on UCloud using the following machines types:*
 
-*For the `1_descriptive_analysis` we used 32 CPU.*
+  - For the `0_descriptive_analysis` we used 32 CPU.
 
-*For the `2_change_point_detection_analysis` and `3_topic_modeling_analysis` we used 1/7 GPU for the embeddings and 128 CPU for the analysis.*
+  - For the `1_change_point_detection_analysis` and `2_topic_modeling_analysis` we used 1/7 GPU for the embeddings and 128 CPU for the analysis.
 
-*For the `4_linguistic_analysis` we used 128 CPU.*
+  - For the `3_linguistic_analysis` we used 128 CPU.
 
 ## Setup
 Prior to running the code, download the complete dataset from here: 
@@ -29,9 +31,9 @@ https://www.kaggle.com/datasets/aryansingh0909/nyt-articles-21m-2000-present
 
 Prior to running the code, download the two lexicons for the linguistic analysis here:
 
-NRC VAD v1: https://saifmohammad.com/WebPages/nrc-vad.html
+  - **NRC VAD v1**: https://saifmohammad.com/WebPages/nrc-vad.html
 
-NRC Emotion Intensity: https://saifmohammad.com/WebPages/AffectIntensity.htm
+  - **NRC Emotion Intensity**: https://saifmohammad.com/WebPages/AffectIntensity.htm
 
 Prior to running the code, run the command below to create a virtual environment (`venv`) and install necessary packages within it:
 ```python
