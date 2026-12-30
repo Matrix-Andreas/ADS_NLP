@@ -25,6 +25,13 @@ The analysis was run via Python 1.146.0 (UCloud).
 
   - For the `3_linguistic_analysis` we used 128 CPU.
 
+## Paths/Folders
+Prior to running the code please add the following empty folders for the exsisting paths to work as intended:
+
+  - Add a `data` folder and store the raw data and the preprocessed data
+  - Add two seperate `embeddings` folder in the `1_change_point_detection_analysis` and `2_topic_modeling_analysis`
+  - Add a `lexicons` folder in the `3_linguistic_analysis` folder and store the two lexicons
+
 ## Setup
 Prior to running the code, download the complete dataset and place it in the `data` folder: 
 https://www.kaggle.com/datasets/aryansingh0909/nyt-articles-21m-2000-present
@@ -39,12 +46,6 @@ Prior to running the code, run the command below to create a virtual environment
 ```python
 bash setup.sh
 ```
-## Paths/Folders
-Prior to running the code please add the following empty folders for the exsisting paths to work as intended:
-
-  - Add a `data` folder and store the raw data and the preprocessed data
-  - Add two seperate `embeddings` folder in the `1_change_point_detection_analysis` and `2_topic_modeling_analysis`
-  - Add a `lexicons` folder in the `3_linguistic_analysis` folder and store the two lexicons
 
 ## Usage
 To activate the environment you can type specify the script's path in the terminal:
