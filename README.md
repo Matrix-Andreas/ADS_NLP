@@ -15,7 +15,7 @@ Folder/File | Description |
 `requirements.txt` | *Contains all required versions of the packages for the analyses* |
 `setup.sh` | *Contains code for the environment* |
 ## Technical Requirements
-The analysis was run via Python 1.146.0 (Ucloud). 
+The analysis was run via Python 1.146.0 (UCloud). 
 
 *Please note that the analyses were computionally intensive and were run on UCloud using the following machines types:*
 
