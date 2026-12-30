@@ -40,9 +40,10 @@ Prior to running the code, run the command below to create a virtual environment
 bash setup.sh
 ```
 ## Paths/Folders
-Prior to running the code please add the following empty folders:
+Prior to running the code please add the following empty folders for the exsisting paths to work as intended:
 
   - Add a `data` folder and store the raw data and the preprocessed data
+  - Add two seperate `embeddings` folder in the `1_change_point_detection_analysis` and `2_topic_modeling_analysis`
   - Add a `lexicons` folder in the `3_linguistic_analysis` folder and store the two lexicons
 
 ## Usage
