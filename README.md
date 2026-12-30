@@ -7,9 +7,9 @@ The repository is structured as such:
 Folder/File | Description |
 --- | --- |
 `0_descriptive_analysis` | *Contains the complete code for the initial preprocessing of the raw data and the decriptive analysis* |
-`1_change_point_detection` | *Contains the complete code for the change point detection analysis and the embeddings used* |
-`2_topic_modeling` | *Contains the complete code for the topic modeling analysis and the embeddings used* |
-`3_linguistic_analysis` | *Contains the complete code for the linguistic analysis, the anovas and an empty folder for the lexicons* |
+`1_change_point_detection` | *Contains the complete code for the change point detection analysis* |
+`2_topic_modeling` | *Contains the complete code for the topic modeling analysis* |
+`3_linguistic_analysis` | *Contains the complete code for the linguistic analysis and the anovas* |
 `data` | *Empty folder for placing the raw data and the processed clean data used for the analyses* |
 `figures` | *Contains all computed figures and plots* |
 `requirements.txt` | *Contains all required versions of the packages for the analyses* |
@@ -39,6 +39,12 @@ Prior to running the code, run the command below to create a virtual environment
 ```python
 bash setup.sh
 ```
+## Paths/Folders
+Prior to running the code please add the following empty folders:
+
+  - Add a `data` folder and store the raw data and the preprocessed data
+  - Add a `lexicons` folder in the `3_linguistic_analysis` folder and store the two lexicons
+
 ## Usage
 To activate the environment you can type specify the script's path in the terminal:
 ```python
