@@ -1,0 +1,15 @@
+elfen==1.3.5
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+plotly==7.3.0
+polars==2.2.0
+ruptures==1.1.10
+scikit-learn==1.10.0
+scipy==1.18.1
+sentence-transformers==6.3.0
+statsmodels==0.15.0
+torch==2.16.0
+topic-wizard==1.1.4
+transformers==5.27.1
+turftopic==0.33.1
